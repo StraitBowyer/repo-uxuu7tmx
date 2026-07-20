@@ -1,0 +1,4 @@
+# Runtime dependencies.
+# Drag-and-drop support in the GUI. The app still runs (browse-only) if this is
+# missing, but the packaged .exe bundles it for full drag-and-drop.
+tkinterdnd2==0.4.2
